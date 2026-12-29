@@ -73,12 +73,12 @@ private fun SettingsScreenPreview() {
     MoaZipTheme {
         SettingsScreen(
             state = SettingsState(
-                householdName = "은정 & 재웅의 집",
+                householdName = "우리 집",
                 members = listOf(
-                    SettingsMemberUiModel("1", "은정", SettingsMemberRole.OWNER),
-                    SettingsMemberUiModel("2", "재웅", SettingsMemberRole.MEMBER),
+                    SettingsMemberUiModel("1", "구성원 1", SettingsMemberRole.OWNER),
+                    SettingsMemberUiModel("2", "구성원 2", SettingsMemberRole.MEMBER),
                 ),
-                inviteCode = "MZ-V89D",
+                inviteCode = "MZ-ABCD",
                 canReissueInviteCode = true,
                 isLoading = false,
             ),
